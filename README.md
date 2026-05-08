@@ -183,4 +183,6 @@ app/src/main/java/com/hsrp/ocr/
 
 ## 📄 License
 
-MIT License — Free for personal and commercial use.
+**Proprietary License — All Rights Reserved.**
+
+This software is the intellectual property of the author. Unauthorized copying, distribution, modification, or use of this software, in whole or in part, is strictly prohibited without prior written permission from the author. See [LICENSE](LICENSE) for full terms.
