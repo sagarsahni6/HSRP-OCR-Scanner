@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- License plate shape -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M24,38 L84,38 Q88,38 88,42 L88,66 Q88,70 84,70 L24,70 Q20,70 20,66 L20,42 Q20,38 24,38 Z" />
+
+    <!-- Plate border -->
+    <path
+        android:strokeColor="#1B5E20"
+        android:strokeWidth="1.5"
+        android:fillColor="#00000000"
+        android:pathData="M26,40 L82,40 Q85,40 85,43 L85,65 Q85,68 82,68 L26,68 Q23,68 23,65 L23,43 Q23,40 26,40 Z" />
+
+    <!-- Text "OCR" on plate -->
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M34,48 L42,48 Q44,48 44,50 L44,58 Q44,60 42,60 L34,60 Q32,60 32,58 L32,50 Q32,48 34,48 Z M35,49 L41,49 Q43,49 43,51 L43,57 Q43,59 41,59 L35,59 Q33,59 33,57 L33,51 Q33,49 35,49 Z" />
+
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M48,48 L56,48 Q58,48 58,50 L58,52 L56,52 L56,50 Q56,49 55,49 L49,49 Q48,49 48,50 L48,58 Q48,59 49,59 L55,59 Q56,59 56,58 L56,56 L58,56 L58,58 Q58,60 56,60 L48,60 Q46,60 46,58 L46,50 Q46,48 48,48 Z" />
+
+    <path
+        android:fillColor="#1B5E20"
+        android:pathData="M62,48 L70,48 Q72,48 72,50 L72,54 Q72,56 70,56 L66,56 L72,60 L69,60 L63,56 L63,60 L61,60 L61,50 Q61,48 62,48 Z M63,49 L63,55 L69,55 Q71,55 71,53 L71,51 Q71,49 69,49 Z" />
+
+    <!-- Scanner line -->
+    <path
+        android:strokeColor="#4CAF50"
+        android:strokeWidth="2"
+        android:fillColor="#00000000"
+        android:pathData="M20,54 L88,54" />
+
+</vector>

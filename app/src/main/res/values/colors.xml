@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary palette -->
+    <color name="primary">#1A237E</color>
+    <color name="primary_dark">#0D1442</color>
+    <color name="primary_light">#3949AB</color>
+
+    <!-- Accent / HSRP Green -->
+    <color name="accent">#2E7D32</color>
+    <color name="accent_light">#4CAF50</color>
+    <color name="accent_dark">#1B5E20</color>
+
+    <!-- Surface colors -->
+    <color name="surface_dark">#121212</color>
+    <color name="surface_card">#1E1E1E</color>
+    <color name="surface_elevated">#2C2C2C</color>
+
+    <!-- Text colors -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0BEC5</color>
+    <color name="text_hint">#78909C</color>
+
+    <!-- Status colors -->
+    <color name="status_success">#4CAF50</color>
+    <color name="status_error">#EF5350</color>
+    <color name="status_warning">#FFA726</color>
+    <color name="status_scanning">#42A5F5</color>
+
+    <!-- Overlay -->
+    <color name="overlay_background">#80000000</color>
+    <color name="scan_frame_border">#FF4CAF50</color>
+    <color name="scan_frame_corner">#FF2E7D32</color>
+
+    <!-- Plate display -->
+    <color name="plate_background">#FFFFFFFF</color>
+    <color name="plate_text">#FF1A237E</color>
+    <color name="plate_border">#FF2E7D32</color>
+
+    <!-- Scan button states -->
+    <color name="scan_button_active">#4CAF50</color>
+    <color name="scan_button_disabled">#616161</color>
+    <color name="scan_button_scanning">#FF9800</color>
+
+    <!-- HSRP Detection badge -->
+    <color name="hsrp_detected_badge">#CC4CAF50</color>
+    <color name="hsrp_not_detected">#99EF5350</color>
+
+    <!-- Review/Edit -->
+    <color name="save_button">#2E7D32</color>
+    <color name="discard_button">#C62828</color>
+    <color name="edit_field_bg">#33FFFFFF</color>
+    <color name="confidence_high">#4CAF50</color>
+    <color name="confidence_medium">#FFA726</color>
+    <color name="confidence_low">#EF5350</color>
+</resources>

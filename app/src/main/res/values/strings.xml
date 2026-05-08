@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HSRP Scanner</string>
+
+    <!-- Scanning States -->
+    <string name="scanning">Scanning for plates…</string>
+    <string name="hsrp_detected">HSRP Plate Detected</string>
+    <string name="no_plate_in_view">No plate in view</string>
+    <string name="tap_scan">Tap SCAN to capture</string>
+    <string name="scanning_plate">Scanning plate…</string>
+    <string name="plate_detected">Plate Detected!</string>
+
+    <!-- Review States -->
+    <string name="review_scan">Review Scanned Data</string>
+    <string name="edit_plate">Tap to edit plate number</string>
+
+    <!-- Action Buttons -->
+    <string name="scan">SCAN</string>
+    <string name="save">Save</string>
+    <string name="discard">Discard</string>
+    <string name="confirm">Confirm</string>
+    <string name="export_excel">Export</string>
+
+    <!-- Save Results -->
+    <string name="saving">Saving…</string>
+    <string name="saved_success">✓ Saved successfully</string>
+    <string name="save_failed">✗ Save failed</string>
+    <string name="duplicate_plate">Plate already scanned recently</string>
+
+    <!-- Export -->
+    <string name="exporting">Exporting…</string>
+    <string name="export_success">✓ Exported successfully</string>
+    <string name="export_failed">Export failed</string>
+    <string name="no_records_to_export">No records to export</string>
+
+    <!-- General -->
+    <string name="recent_scans">Recent Scans</string>
+    <string name="no_recent_scans">No plates scanned yet</string>
+    <string name="no_plate_found">No plate found</string>
+    <string name="camera_permission_required">Camera permission is required to scan plates</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="point_camera">Point camera at HSRP plate</string>
+    <string name="voice_plate_detected">Plate detected</string>
+    <string name="retake">Retake</string>
+</resources>
